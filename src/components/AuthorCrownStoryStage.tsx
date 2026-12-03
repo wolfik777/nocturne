@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { clamp01, computeAuthorCrownStoryStage } from '../utils/cinemaScroll';
 
-const CROWN_TITANIUM_3D_URL = '/assets/cinema/cinema-crown-titanium-3d.png';
-const CLOCK_TITANIUM_3D_URL = '/assets/cinema/cinema-clock-3d.png';
+const CROWN_TITANIUM_3D_URL = 'assets/cinema/cinema-crown-titanium-3d.png';
+const CLOCK_TITANIUM_3D_URL = 'assets/cinema/cinema-clock-3d.png';
 
 /**
  * Razor-sharp cold brushed-titanium 5-point metallic star matching the Cinema4D crown finish.

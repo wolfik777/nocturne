@@ -49,9 +49,9 @@ test('resolveFrameIndex restores Ace pendant and watch/rings tail while excludin
 
   assert.equal(resolveFrameIndex(0), 0);
   assert.equal(resolveFrameIndex(1), 139);
-  assert.equal(getCinemaFrameUrl(0), '/assets/cinema/frames/f_001.webp');
-  assert.equal(getCinemaFrameUrl(64), '/assets/cinema/frames/f_065.webp');
-  assert.equal(getCinemaFrameUrl(139), '/assets/cinema/frames/f_140.webp');
+  assert.equal(getCinemaFrameUrl(0), 'assets/cinema/frames/f_001.webp');
+  assert.equal(getCinemaFrameUrl(64), 'assets/cinema/frames/f_065.webp');
+  assert.equal(getCinemaFrameUrl(139), 'assets/cinema/frames/f_140.webp');
 });
 
 test('mapScrollToVideoProgress is monotonic with two deliberate slow-mo lingers (Ace pendant + watch & 3 rings)', () => {
