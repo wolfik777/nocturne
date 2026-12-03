@@ -1,6 +1,0 @@
-{
-  "name": "NOCTURNE REEL — Cinema, Sound & Voice",
-  "description": "Интерактивный 3D-портфолио и аудиовизуальное пространство: киношная эстетика Orange & Teal, звук, вокал, дикторская озвучка и игры.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
