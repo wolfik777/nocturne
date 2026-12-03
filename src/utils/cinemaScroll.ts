@@ -115,7 +115,7 @@ export function resolveFrameIndex(
  */
 export function getCinemaFrameUrl(frameIndex: number): string {
   const clamped = Math.min(CINEMA_FRAME_COUNT - 1, Math.max(0, Math.floor(frameIndex)));
-  return `/assets/cinema/frames/f_${String(clamped + 1).padStart(3, '0')}.webp`;
+  return `assets/cinema/frames/f_${String(clamped + 1).padStart(3, '0')}.webp`;
 }
 
 /**
