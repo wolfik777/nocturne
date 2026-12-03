@@ -1,0 +1,391 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Onest", "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-editorial: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Manrope", "Onest", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #050608;
+  --color-obsidian-surface: #0b0d12;
+  --color-crimson: #e11d48;
+  --color-cinema-teal: #18b6d0;
+  --color-cinema-orange: #ff7a2f;
+  --color-silver: #e5e7eb;
+}
+
+@layer base {
+  html {
+    background-color: #050608;
+    color: #f3f4f6;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #050608;
+    color: #f3f4f6;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Pure-black 3D metallic chrome assets seamlessly lifted onto obsidian */
+.chrome-blend {
+  mix-blend-mode: screen;
+}
+
+/* Brushed platinum-silver headline metallic finish matching chrome crystals, rings & watch */
+.text-silver-chrome {
+  background: linear-gradient(
+    118deg,
+    #ffffff 0%,
+    #e8edf5 26%,
+    #b6c0d0 52%,
+    #f8fafc 78%,
+    #c4cddb 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 18px rgba(226, 232, 240, 0.14));
+}
+
+/* Softer matte silver gradient for secondary accents and numerals */
+.text-silver-soft {
+  background: linear-gradient(120deg, #f3f6fb 0%, #c4ccd9 55%, #8f99aa 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Warm luminous champagne-platinum finish reserved for the final editorial screen */
+.text-platinum-warm {
+  background: linear-gradient(
+    116deg,
+    #fffdf8 0%,
+    #f6ead8 28%,
+    #d6cbb8 54%,
+    #fffaf0 80%,
+    #d8d2c7 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 20px rgba(246, 234, 216, 0.14));
+}
+
+/* Seamless 4-edge studio melt applied directly to tight-fitting Photo 1 bounds — zero box seam */
+.cinema-slit-mask {
+  mask-image:
+    linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0, 0, 0, 0.25) 5%,
+      rgba(0, 0, 0, 0.8) 12%,
+      #000 22%,
+      #000 78%,
+      rgba(0, 0, 0, 0.8) 88%,
+      rgba(0, 0, 0, 0.25) 95%,
+      transparent 100%
+    ),
+    linear-gradient(
+      to bottom,
+      transparent 0%,
+      rgba(0, 0, 0, 0.55) 3%,
+      #000 8%,
+      #000 92%,
+      rgba(0, 0, 0, 0.55) 97%,
+      transparent 100%
+    );
+  mask-composite: intersect;
+  -webkit-mask-image:
+    linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0, 0, 0, 0.25) 5%,
+      rgba(0, 0, 0, 0.8) 12%,
+      #000 22%,
+      #000 78%,
+      rgba(0, 0, 0, 0.8) 88%,
+      rgba(0, 0, 0, 0.25) 95%,
+      transparent 100%
+    ),
+    linear-gradient(
+      to bottom,
+      transparent 0%,
+      rgba(0, 0, 0, 0.55) 3%,
+      #000 8%,
+      #000 92%,
+      rgba(0, 0, 0, 0.55) 97%,
+      transparent 100%
+    );
+  -webkit-mask-composite: source-in;
+}
+
+/* Smooth borderless cinema aperture melt into living backdrop — zero harsh rectangle outline */
+.cinema-slit-mask-video {
+  mask-image:
+    linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0, 0, 0, 0.18) 5%,
+      rgba(0, 0, 0, 0.7) 13%,
+      #000 22%,
+      #000 78%,
+      rgba(0, 0, 0, 0.7) 87%,
+      rgba(0, 0, 0, 0.18) 95%,
+      transparent 100%
+    ),
+    linear-gradient(
+      to bottom,
+      transparent 0%,
+      rgba(0, 0, 0, 0.6) 3%,
+      #000 7%,
+      #000 92%,
+      rgba(0, 0, 0, 0.52) 97%,
+      transparent 100%
+    );
+  mask-composite: intersect;
+  -webkit-mask-image:
+    linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0, 0, 0, 0.18) 5%,
+      rgba(0, 0, 0, 0.7) 13%,
+      #000 22%,
+      #000 78%,
+      rgba(0, 0, 0, 0.7) 87%,
+      rgba(0, 0, 0, 0.18) 95%,
+      transparent 100%
+    ),
+    linear-gradient(
+      to bottom,
+      transparent 0%,
+      rgba(0, 0, 0, 0.6) 3%,
+      #000 7%,
+      #000 92%,
+      rgba(0, 0, 0, 0.52) 97%,
+      transparent 100%
+    );
+  -webkit-mask-composite: source-in;
+}
+
+/* Seamless 4-edge obsidian melt for the dark-mirror music portrait (zero visible box border) */
+.obsidian-portrait-mask {
+  mask-image:
+    linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0, 0, 0, 0.45) 8%,
+      #000 18%,
+      #000 82%,
+      rgba(0, 0, 0, 0.45) 92%,
+      transparent 100%
+    ),
+    linear-gradient(
+      to bottom,
+      transparent 0%,
+      rgba(0, 0, 0, 0.6) 6%,
+      #000 14%,
+      #000 84%,
+      rgba(0, 0, 0, 0.45) 93%,
+      transparent 100%
+    );
+  mask-composite: intersect;
+  -webkit-mask-image:
+    linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0, 0, 0, 0.45) 8%,
+      #000 18%,
+      #000 82%,
+      rgba(0, 0, 0, 0.45) 92%,
+      transparent 100%
+    ),
+    linear-gradient(
+      to bottom,
+      transparent 0%,
+      rgba(0, 0, 0, 0.6) 6%,
+      #000 14%,
+      #000 84%,
+      rgba(0, 0, 0, 0.45) 93%,
+      transparent 100%
+    );
+  -webkit-mask-composite: source-in;
+}
+
+/* Mathematically seamless monochrome edge shimmer: 200% tall identical halves traveling -50% -> 0% */
+@keyframes border-ray-flow {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, -50%, 0);
+  }
+}
+
+@keyframes border-ray-breathe {
+  0%,
+  100% {
+    opacity: 0.42;
+  }
+  50% {
+    opacity: 0.88;
+  }
+}
+
+@keyframes scroll-thread-pulse {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: scaleY(0.55);
+  }
+  50% {
+    opacity: 0.92;
+    transform: scaleY(1);
+  }
+}
+
+@keyframes hero-cinema-breathe {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.028);
+  }
+}
+
+@keyframes sound-wave-ripple {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.65;
+  }
+  100% {
+    transform: scale(1.78);
+    opacity: 0;
+  }
+}
+
+@keyframes sound-bar-dance {
+  0%,
+  100% {
+    transform: scaleY(0.32);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-border-ray {
+  animation: border-ray-flow 12s linear infinite;
+}
+
+.animate-border-ray-breathe {
+  animation: border-ray-breathe 6.4s ease-in-out infinite;
+}
+
+.animate-scroll-thread {
+  transform-origin: top center;
+  animation: scroll-thread-pulse 2.8s ease-in-out infinite;
+}
+
+.animate-hero-breathe {
+  transform-origin: 50% 24%;
+  animation: hero-cinema-breathe 13s ease-in-out infinite;
+}
+
+.animate-sound-ripple {
+  animation: sound-wave-ripple 2.1s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.animate-sound-ripple-delayed {
+  animation: sound-wave-ripple 2.1s cubic-bezier(0.16, 1, 0.3, 1) 1.05s infinite;
+}
+
+@keyframes crown-levitate {
+  0%,
+  100% {
+    transform: translate3d(0, 0px, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+@keyframes orbit-slow {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbit-reverse {
+  0% {
+    transform: rotate(360deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.animate-sound-bar {
+  transform-origin: center;
+  animation: sound-bar-dance 0.9s ease-in-out infinite;
+}
+
+.animate-crown-levitate {
+  animation: crown-levitate 4.4s ease-in-out infinite;
+}
+
+.animate-orbit-slow {
+  transform-origin: center;
+  animation: orbit-slow 46s linear infinite;
+}
+
+.animate-orbit-reverse {
+  transform-origin: center;
+  animation: orbit-reverse 68s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-border-ray,
+  .animate-border-ray-breathe,
+  .animate-scroll-thread,
+  .animate-hero-breathe,
+  .animate-sound-ripple,
+  .animate-sound-ripple-delayed,
+  .animate-sound-bar,
+  .animate-crown-levitate,
+  .animate-orbit-slow,
+  .animate-orbit-reverse {
+    animation: none;
+  }
+}
