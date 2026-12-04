@@ -181,7 +181,7 @@ export const CINEMA_REEL_FRAMES: readonly CinemaReelFrame[] = [
     label: 'Полный рост',
     subtitle: 'Студийный кадр в полный рост',
     mediaType: 'image',
-    src: 'assets/cinema/photo1-graded.webp',
+    src: 'assets/cinema/photo1-cutout.webp',
     objectPosition: '50% 48%',
     anchorProgress: 0,
   },
