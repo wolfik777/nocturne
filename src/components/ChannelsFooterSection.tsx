@@ -649,8 +649,8 @@ export function ChannelsFooterSection() {
             style={{ opacity: 0, visibility: 'hidden' }}
           >
             <img
-              src={ARCHIVE_ASSETS.authorCloseupFinale}
-              alt="Портрет автора крупным планом"
+              src={ARCHIVE_ASSETS.authorCutout}
+              alt="Автор — вырезанный портрет"
               referrerPolicy="no-referrer"
               draggable={false}
               className="h-[44vh] max-h-[370px] w-auto max-w-[84vw] select-none object-contain object-bottom sm:h-[52vh] sm:max-h-[480px] lg:h-[58vh] lg:max-h-[545px]"
